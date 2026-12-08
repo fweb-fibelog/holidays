@@ -27,7 +27,10 @@
   --body:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:dark;
 }
-*{box-sizing:border-box}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.scene,.light,.again{outline:none}
+.light:focus,.light:focus-visible{outline:none!important}
 html,body{height:100%;margin:0;overflow:hidden}
 body{background:radial-gradient(60% 34% at 50% 40%,rgba(255,210,122,.13),transparent 70%) fixed,radial-gradient(90% 60% at 50% 34%,var(--deep) 0%,var(--night) 70%) fixed var(--night);color:var(--snow);font-family:var(--body);font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased}
 canvas#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
